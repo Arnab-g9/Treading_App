@@ -1,0 +1,16 @@
+export const ImageSource = {
+    bellIcon: require('../../../assets/images/bell.png'),
+    candelIcon: require('../../../assets/images/candel.png'),
+    clockIcon: require('../../../assets/images/clock.png'),
+    dashboardIcon: require('../../../assets/images/dashboard.png'),
+    downloadIcon: require('../../../assets/images/download.png'),
+    forwardIcon: require('../../../assets/images/forward.png'),
+    globeIcon: require('../../../assets/images/globe.png'),
+    hamburgerIcon: require('../../../assets/images/hamburger.png'),
+    optionsIcon: require('../../../assets/images/options.png'),
+    performanceIcon: require('../../../assets/images/performance.png'),
+    plusIcon: require('../../../assets/images/plus.png'),
+    rightArrowIcon: require('../../../assets/images/rightArrow.png'),
+    upDownIcon: require('../../../assets/images/up-down.png'),
+    user: require('../../../assets/images/user.png'),
+}
